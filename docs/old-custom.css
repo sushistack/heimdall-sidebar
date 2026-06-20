@@ -1,0 +1,55 @@
+/* 🔴 부모 #main: 세로중앙→상단, 가로중앙→풀폭, wrap 제거(그래야 stretch 작동) */
+#app main {
+  justify-content: flex-start !important;   /* 세로 상단 정렬 */
+  align-items: stretch !important;          /* 가로 풀폭 */
+  flex-wrap: nowrap !important;
+}
+
+/* === masonry === */
+#app #sortable.categories {
+  flex: 0 0 auto !important;                 /* 내용 높이만큼 (세로로 안 늘어남) */
+  display: block !important;
+  width: auto !important;
+  column-width: 320px;
+  column-gap: 28px;
+  margin: 0 !important;
+  padding: 28px;
+  box-sizing: border-box;
+}
+#app #sortable.categories .category {
+  display: block !important;
+  max-width: 400px;
+  -webkit-column-break-inside: avoid;
+  break-inside: avoid;
+  margin: 0 0 24px 0 !important;
+  box-sizing: border-box;
+  background-color: rgba(0,0,0,.22);
+  border-radius: 10px;
+  overflow: hidden;
+  padding-bottom: 12px;
+}
+#app #sortable.categories .category > .title {
+  margin: 0 0 10px 0;
+  padding: 10px 0 10px 16px;
+  background-color: #0000004f;
+  font-size: .9em;
+}
+#app #sortable.categories .category .item-container {
+  display: block !important;
+  width: auto !important;
+  min-width: 0 !important;
+  margin: 0 14px 6px 14px !important;
+}
+#app #sortable.categories .category .item {
+  width: auto !important;
+  min-width: 0 !important;
+  height: 38px !important;
+  background-color: #161b1f;
+  box-sizing: border-box;
+}
+.item .details .title { font-size: .88em; }
+.item::after { display: none; }
+.fa-arrow-alt-to-right { display: none; }
+.app-icon { max-width: 24px; max-height: 24px; }
+.app-icon-container { flex-basis: 28px; }
+.tooltip { display: none; }
