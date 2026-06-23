@@ -11,7 +11,7 @@
     },
     "condition": {
       "requestDomains": [
-        "heimdall.eli.kr"
+        "homepage.eli.kr"
       ],
       "resourceTypes": ["sub_frame"]
     }

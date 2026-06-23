@@ -1,11 +1,11 @@
 {
   "manifest_version": 3,
-  "name": "Heimdall Sidebar",
-  "description": "Heimdall (heimdall.eli.kr) sidebar panel for Firefox",
-  "version": "0.1.0",
+  "name": "Homepage Sidebar",
+  "description": "Homepage (homepage.eli.kr) sidebar panel for Firefox",
+  "version": "0.2.0",
   "browser_specific_settings": {
     "gecko": {
-      "id": "heimdall-sidebar@eli.kr",
+      "id": "homepage-sidebar@eli.kr",
       "strict_min_version": "115.0"
     }
   },
@@ -15,7 +15,7 @@
   },
   "sidebar_action": {
     "default_panel": "sidebar/sidebar.html",
-    "default_title": "Heimdall",
+    "default_title": "Homepage",
     "default_icon": {
       "16": "icons/icon-16.png",
       "32": "icons/icon-32.png",
@@ -26,7 +26,7 @@
     "declarativeNetRequest"
   ],
   "host_permissions": [
-    "https://heimdall.eli.kr/*"
+    "https://homepage.eli.kr/*"
   ],
   "declarative_net_request": {
     "rule_resources": [

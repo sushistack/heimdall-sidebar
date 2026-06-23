@@ -1,6 +1,6 @@
-# Heimdall Sidebar
+# Homepage Sidebar
 
-Firefox sidebar panel for [Heimdall](https://heimdall.eli.kr). Loads the
+Firefox sidebar panel for [Homepage](https://homepage.eli.kr). Loads the
 dashboard in a sidebar iframe and strips `X-Frame-Options` / `Content-Security-Policy`
 response headers (via `declarativeNetRequest`) so it can be framed.
 
@@ -8,7 +8,7 @@ response headers (via `declarativeNetRequest`) so it can be framed.
 
 1. Open `about:debugging#/runtime/this-firefox`
 2. **Load Temporary Add-on…** → select `manifest.json`
-3. Open the sidebar: `View → Sidebar → Heimdall` (or `Ctrl+B` and pick Heimdall)
+3. Open the sidebar: `View → Sidebar → Homepage` (or `Ctrl+B` and pick Homepage)
 
 ## Release
 
@@ -19,5 +19,5 @@ Push a `vX.Y.Z` tag matching `manifest.json`'s `version`. The
 
 ## Icons
 
-`icons/*.png` are generated placeholders (teal "H"). Replace with real Heimdall
-branding if desired.
+`icons/homepage.png` is the source image. The extension uses generated
+`icons/icon-*.png` files for its toolbar and add-on icons.
